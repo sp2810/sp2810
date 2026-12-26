@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Suraj Pawar 👋
 
-<!--
-**sp2810/sp2810** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer | React.js | JavaScript
 
-Here are some ideas to get you started:
+I am a Frontend Developer with 4.5 years of experience building responsive and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working with React.js and JavaScript.
+- 🌱 Learning TypeScript and AI integrations.
+- 💻 Interested in building scalable frontend applications.
+- 🚀 Building an AI Resume Analyzer using React.js and Gemini AI.
+
+### 🛠️ Technical Skills
+
+- **Frontend:** React.js, JavaScript, HTML5, CSS3
+- **Styling:** Tailwind CSS, Material UI
+- **State Management:** Redux Toolkit
+- **API Integration:** REST APIs, Fetch API
+- **Tools:** Git, GitHub, VS Code, Postman
+
+### 🚀 Featured Projects
+
+**1. AI Resume Analyzer**
+- React.js frontend
+- Spring Boot backend
+- Gemini AI integration
+- Resume and job description matching
+
+**2. React Dashboard**
+- API integration
+- Search and filtering
+- Responsive UI
+
+### 📫 Connect With Me
+
+- LinkedIn: [Your LinkedIn URL](https://www.linkedin.com/)
+- GitHub: [sp2810](https://github.com/sp2810)
